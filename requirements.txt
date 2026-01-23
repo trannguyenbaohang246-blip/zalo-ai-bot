@@ -1,0 +1,4 @@
+python-zalo-bot
+google-genai
+python-dotenv
+httpx
