@@ -60,8 +60,8 @@ def generate_ai_response(user_id, user_message):
 
         # Call Gemini API
         response = client.models.generate_content(
-            model="gemini-4-hydrogen
-",
+            model="gemini-4-hydrogen",
+
             contents=full_prompt,
         )
 
